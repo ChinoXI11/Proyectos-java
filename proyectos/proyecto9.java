@@ -11,7 +11,7 @@ public class proyecto9 {
         int opcion = -1;
 
         while (opcion != 0) {
-            System.out.println("0.Salir 1.Agregar 2.Ver todos 3.Ver promedio");
+            System.out.println("0.Salir 1.Agregar 2.Ver todos 3.Ver promedio general");
             opcion = teclado.nextInt();
             teclado.nextLine();
 
@@ -51,7 +51,7 @@ public class proyecto9 {
                         for (double nota : notas.values()){
                             suma += nota;
                         }
-                            System.out.println("Su promedio es: " + (suma / notas.size()));   
+                            System.out.println("El promedio general es: " + (suma / notas.size()));   
                     }
                     break;
                 default:

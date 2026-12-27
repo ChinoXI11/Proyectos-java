@@ -13,6 +13,7 @@ Aplicaciones de consola que desarrollo mientras aprendo Java.
 | 7. Agenda de contactos | HashMap, búsqueda y menus |
 | 8. Cajero automático | Validaciones y control de saldo |
 | 9. Sistema de notas | HashMap y promedio general |
+| 10. Cronómetro y temporizador | for, pausas y formato de texto |
 
 
 Para ejecutar uno (JDK 11 o superior): `java proyecto1.java`
