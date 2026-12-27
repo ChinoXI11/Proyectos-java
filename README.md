@@ -10,6 +10,9 @@ Aplicaciones de consola que desarrollo mientras aprendo Java.
 | 4. Generador de contraseñas | Random, for y String |
 | 5. Adivina el número | while, condicionales y contadores |
 | 6. Lista de tareas | ArrayList y menús |
-| 7. Agenda de contactos | HashMap, búsquedas y menús |
+| 7. Agenda de contactos | HashMap, búsqueda y menus |
+| 8. Cajero automático | Validaciones y control de saldo |
+| 9. Sistema de notas | HashMap y promedio general |
+
 
 Para ejecutar uno (JDK 11 o superior): `java proyecto1.java`
