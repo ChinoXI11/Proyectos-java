@@ -11,5 +11,6 @@ Aplicaciones de consola que desarrollo mientras aprendo Java.
 | 5. Adivina el número | while, condicionales y contadores |
 | 6. Lista de tareas | ArrayList y menús |
 | 7. Agenda de contactos | HashMap, búsquedas y menús |
+| 8. Cajero automático | Validaciones y control de saldo |
 
 Para ejecutar uno (JDK 11 o superior): `java proyecto1.java`
