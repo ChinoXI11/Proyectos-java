@@ -9,5 +9,6 @@ Aplicaciones de consola que desarrollo mientras aprendo Java.
 | 3. Conversor de monedas | Constantes y validaciones |
 | 4. Generador de contraseñas | Random, for y String |
 | 5. Adivina el número | while, condicionales y contadores |
+| 6. Lista de tareas | ArrayList y menús |
 
 Para ejecutar uno (JDK 11 o superior): `java proyecto1.java`
