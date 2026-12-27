@@ -16,4 +16,5 @@ Aplicaciones de consola que desarrollo mientras aprendo Java.
 | 10. Cronómetro y temporizador | for, pausas y formato de texto |
 
 
+
 Para ejecutar uno (JDK 11 o superior): `java proyecto1.java`
