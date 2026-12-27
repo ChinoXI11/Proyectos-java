@@ -16,7 +16,7 @@ public class proyecto4 {
             return ;
         }
 
-        String contrasena = "";   // empieza vacia
+        String contrasena = "";  
 
         for (int i = 0; i < longitud; i++) {
          int numero = azar.nextInt(caracteres.length());
